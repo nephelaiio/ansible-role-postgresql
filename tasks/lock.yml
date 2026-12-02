@@ -26,7 +26,7 @@
         name: python3-dnf-plugin-versionlock
 
     - name: Configure dnf package locks
-      community.general.yum_versionlock:
+      community.general.dnf_versionlock:
         name: "{{ _package_target }}"
         state: "{{ 'absent' if _lock_state == 'install' else 'present' }}"
       vars:
